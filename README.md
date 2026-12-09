@@ -1,7 +1,7 @@
 # CPlusKit
 
 <p align="center">
-  <img src="assets/cpluskit.png" alt="CPlusKit — C++ Utility Library by Varun Mangwani" width="100%" />
+  <img src="cpluskit.png" alt="CPlusKit — C++ Utility Library by Varun Mangwani" width="100%" />
 </p>
 
 <p align="center">
